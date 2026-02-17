@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867655899686",
+    "project_id": "ai-career-mentor-d3642",
+    "storage_bucket": "ai-career-mentor-d3642.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867655899686:android:f03f611c80db2b9dc9a4e7",
+        "android_client_info": {
+          "package_name": "com.yourcompany.ai_career_mentor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6y9v_wk0sPkJjuEjPgTLrr_tAqJg78tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
